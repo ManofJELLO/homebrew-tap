@@ -1,6 +1,6 @@
 cask "fishsticks-and-custard" do
-  version "0.23.0"
-  sha256 "eddd2b344a435aea489a2a56bce8e7e9c0b110c3710c9b2440fc900161f8802e"
+  version "0.23.1"
+  sha256 "6964ab346c499b6d4421d9b373e8d8c765b5a4a9a7e89cbe6b26e78f6b8f90c0"
 
   url "https://github.com/ManofJELLO/fishsticks-and-custard/releases/download/v#{version}/FishsticksAndCustard-#{version}.zip"
   name "Fishsticks & Custard"
