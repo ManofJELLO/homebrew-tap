@@ -1,6 +1,6 @@
 cask "aerospace-jello" do
-  version "0.21.3-jello.41"
-  sha256 "fb7d99dee459e1a4ffebd0f12d4ed03fc1263cd13800406952ea80a082667b40"
+  version "0.21.3-jello.42"
+  sha256 "3afaac871fd12228cc0d65fcff313fac0f8137b16f274c27df481135e93dbbc7"
 
   url "https://github.com/ManofJELLO/AeroSpace_Jello/releases/download/v#{version}/AeroSpace-v#{version}.zip"
   name "AeroSpace (Jello fork)"
