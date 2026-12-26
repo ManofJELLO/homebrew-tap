@@ -1,6 +1,6 @@
 cask "custard-fish" do
-  version "0.32.0"
-  sha256 "c1ef6ad6caa13ff24fc8cefaeb8d6696882fc42833f2cd3e99e0cc20fde49347"
+  version "0.33.0"
+  sha256 "bf61ca365213a580b5b38435df2596d236cc666efb98e897f12d4059a497e18f"
 
   url "https://github.com/ManofJELLO/custard-fish/releases/download/v#{version}/CustardFish-#{version}.zip"
   name "Custard Fish"
