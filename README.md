@@ -14,13 +14,15 @@ brew install --cask ManofJELLO/tap/aerospace-jello
 
 Conflicts with the upstream `aerospace` cask; uninstall that first.
 
-## Fishsticks & Custard
+## Custard Fish
 
-[Fishsticks & Custard](https://github.com/ManofJELLO/fishsticks-and-custard) is a
+[Custard Fish](https://github.com/ManofJELLO/custard-fish) is a
 voice assistant in the menu bar for Claude, Codex, Antigravity or OpenCode
 (Apple silicon, macOS 13 or later).
 
 ```bash
-brew install --cask ManofJELLO/tap/fishsticks-and-custard
+brew install --cask ManofJELLO/tap/custard-fish
 fsc fetch-models
 ```
+
+It was called Fishsticks & Custard up to 0.31: `brew upgrade` moves you to the new name.
