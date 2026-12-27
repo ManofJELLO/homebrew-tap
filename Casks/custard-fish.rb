@@ -1,6 +1,6 @@
 cask "custard-fish" do
-  version "0.36.0"
-  sha256 "363a2073c8ecd2095fd49926d9afe9a128ba99cc200f20d3887b1f7bf5e9ecff"
+  version "0.37.0"
+  sha256 "baad620c9f5a4e849592e9a23e800dec8d6c87cbc77d475617446dc01388bff2"
 
   url "https://github.com/ManofJELLO/custard-fish/releases/download/v#{version}/CustardFish-#{version}.zip"
   name "Custard Fish"
@@ -9,6 +9,12 @@ cask "custard-fish" do
 
   depends_on macos: :ventura
   depends_on arch: :arm64
+
+  # The library that runs the voice on the graphics needs it. `depends_on`
+  # knows only whole versions; stopping here, an upgrade puts the old one back.
+  preflight do
+    raise "Custard Fish needs macOS 13.4 or later: update macOS first" if MacOS.full_version < "13.4"
+  end
 
   app "CustardFish.app"
   binary "#{appdir}/CustardFish.app/Contents/MacOS/fsc"
